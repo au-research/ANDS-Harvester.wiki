@@ -14,7 +14,7 @@ tar -xf Python-3.4.0.tgz
 cd  Python-3.4.0
 ./configure
 make 
-make test (if you not sure that it will build and install)
+make test (if you are not sure that it will build and install)
 sudo make install
 ```
 
