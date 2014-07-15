@@ -11,7 +11,7 @@ The instruction will install the harvester in `/usr/local/harvester` with the ha
 Checkout the repository
 ```
 cd /usr/local/
-sudo git checkout https://github.com/au-research/ANDS-Harvester.git harvester
+sudo git clone https://github.com/au-research/ANDS-Harvester.git harvester
 ```
 Configure the ANDS Harvester
 ```
