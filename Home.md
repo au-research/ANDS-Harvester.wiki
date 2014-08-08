@@ -31,9 +31,14 @@ sudo git clone https://github.com/au-research/ANDS-Harvester.git harvester
 ```
 Configure the ANDS Harvester
 ```
+cd harvester
 sudo cp myconfig.sample myconfig.py
-sudo vim myconfig.py
+sudo vi myconfig.py
 ```
+
+Download Saxon 8
+Use a search engine to find saxon8.jar.
+Install it as /usr/share/java/saxon8.jar
 
 Sample Configurations
 ```
@@ -41,9 +46,12 @@ test_limit = 99999 #provide an upper limit for all the harvested records, will g
 polling_frequency = 30 #frequency for the harvester to write to the database and check for jobs, in seconds
 max_up_seconds_per_harvest = 7200 #sets the upper limit time for a single harvest thread, terminate after this number of seconds
 run_dir = '/usr/local/harvester/' #the current directory of the harvester
+# context = ssl.SSLContext(ssl.PROTOCOL_SSLv3) # comment out this line
+# context.load_cert_chain(certfile="<pathto:cert.pem>") # comment out this line
 admin_email_addr = '' #the email address for the site admin, use for reporting
 response_url = 'http://localhost/registry/import/put/' #URL to the import controller for the registry
 data_store_path = '/var/harvested_contents'
+log_dir= run_dir + 'log'
 java_home = '/usr/bin/java' #path to the java_bin
 saxon_jar = '/usr/share/java/saxon8.jar' #path to the saxon library
 db_host = <database host>
@@ -70,6 +78,7 @@ sudo chmod 777 -R harvested_contents
 
 Start the harvester with 
 ```
+cd /usr/local/harvester
 ./startHarvester.sh
 ```
 
