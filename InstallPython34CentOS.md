@@ -8,8 +8,8 @@ ANDS-Registry-Core, you will have these installed.)
 ```
 sudo yum install mod_ssl openssl openssl-devel
 ```
-download Python 3.4
- ```
+Download and install Python 3.4
+```
 cd
 wget https://www.python.org/ftp/python/3.4.0/Python-3.4.0.tgz
 tar zxf Python-3.4.0.tgz
@@ -20,8 +20,8 @@ make test (if you are not sure if it will work)
 sudo make install
 ```
 
-download pymysql
- ```
+Download and install pymysql
+```
 cd
 wget https://pymysql.googlecode.com/files/PyMySQL3-0.4.tar.gz
 tar zxf PyMySQL3-0.4.tar.gz
@@ -29,4 +29,4 @@ cd PyMySQL3-0.4
 sudo /usr/local/bin/python3 setup.py install
 ```
 
-Python3.4 is now installed correctly, you can test by running `/usr/local/bin/python3 --version`
+Python 3.4 is now installed correctly. You can test it by running `/usr/local/bin/python3 --version`
