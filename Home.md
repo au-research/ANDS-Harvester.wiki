@@ -24,23 +24,25 @@ The ANDS Harvester requires Python 3.4 to be installed on the server. The [instr
 
 The instruction will install the harvester in `/usr/local/harvester` with the harvested contents being in `/var/harvested_contents`
 
-Checkout the repository
+### Checkout the repository
 ```
 cd /usr/local/
 sudo git clone https://github.com/au-research/ANDS-Harvester.git harvester
 ```
-Configure the ANDS Harvester
+### Configure the ANDS Harvester
 ```
 cd harvester
 sudo cp myconfig.sample myconfig.py
 sudo vi myconfig.py
 ```
+See below for sample/recommended settings for `myconfig.py`.
 
-Download Saxon 8
+### Download Saxon 8
 Use a search engine to find saxon8.jar.
 Install it as /usr/share/java/saxon8.jar
 
-Sample Configurations
+# Sample Configurations
+
 ```
 test_limit = 99999 #provide an upper limit for all the harvested records, will go to this limit and then complete
 polling_frequency = 30 #frequency for the harvester to write to the database and check for jobs, in seconds
