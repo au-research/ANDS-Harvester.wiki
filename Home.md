@@ -64,6 +64,8 @@ harvest_table = 'harvests'
 harvester_specific_datasource_attributes = "'xsl_file','title','harvest_method','uri','provider_type','advanced_harvest_mode','oai_set', 'advanced_harvest_mode'"
 ```
 
+# Permissions
+
 Make sure the log directory is created and writable
 ```
 cd /usr/local/harvester
@@ -78,10 +80,23 @@ sudo mkdir harvested_contents
 sudo chmod 777 -R harvested_contents
 ```
 
-Start the harvester with 
+# Install Linux service
+
+The file `ands-harvester` is a System V init script to be copied into
+`/etc/init.d`. Copy it into place:
+
 ```
 cd /usr/local/harvester
-./startHarvester.sh
+sudo cp ands-harvester /etc/init.d
+sudo chmod 755 /etc/init.d/ands-harvester
+sudo chkconfig --add ands-harvester
+sudo chkconfig ands-harvester on
 ```
 
-This script will run the harvester daemon in the background and will write logs to the given directory. The shell script is equivalent to `sudo /usr/local/bin/python3 harvester_daemon.py run > daemon_log.txt 2>&1 &`
+# Start the harvester
+
+Start the harvester with 
+```
+sudo service ands-harvester start
+
+```
