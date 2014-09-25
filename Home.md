@@ -18,6 +18,16 @@ Whilst the Harvester can retrieve metadata in any format, it must be transformed
 
 The Harvester can perform simultaneous harvests; the maximum number of concurrent harvests can be set within its configuration.
 
+## Requirements
+
+The following are requirements to run the Harvester:
+* Python 3.4
+* Java Runtime Environment (either a JRE or a JDK)
+* Saxon 8
+
+Installation of Java is covered in the Registry installation instructions. Installation of Python and Saxon is covered below.
+
+
 ## Installation
 
 The ANDS Harvester requires Python 3.4 to be installed on the server. The [instructions](InstallPython34CentOS) on how to install Python 3.4 on a centOS machine is available for viewing.
