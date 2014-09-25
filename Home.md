@@ -47,13 +47,13 @@ Install it as /usr/share/java/saxon8.jar
 test_limit = 99999 #provide an upper limit for all the harvested records, will go to this limit and then complete
 polling_frequency = 30 #frequency for the harvester to write to the database and check for jobs, in seconds
 max_up_seconds_per_harvest = 7200 #sets the upper limit time for a single harvest thread, terminate after this number of seconds
-run_dir = '/usr/local/harvester/' #the current directory of the harvester
+run_dir = '/usr/local/harvester' #the current directory of the harvester
 # context = ssl.SSLContext(ssl.PROTOCOL_SSLv3) # comment out this line
 # context.load_cert_chain(certfile="<pathto:cert.pem>") # comment out this line
 admin_email_addr = '' #the email address for the site admin, use for reporting
 response_url = 'http://localhost/registry/import/put/' #URL to the import controller for the registry
 data_store_path = '/var/harvested_contents'
-log_dir= run_dir + 'log'
+log_dir= run_dir + '/log'
 java_home = '/usr/bin/java' #path to the java_bin
 saxon_jar = '/usr/share/java/saxon8.jar' #path to the saxon library
 db_host = <database host>
